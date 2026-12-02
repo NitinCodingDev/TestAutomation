@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="_XmT9-2m6UqeeWeAK5ccMg" Reference="TepcmkiAk0qWEVwoSZb8tw/mSOWGb4QRk-PZiY5icMlfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="1110, 157, 590, 875" ContentHash="3-TwIRNKZUO3e3A8CeGbFg" FilePath="[Config(&quot;SAP_LogonPath&quot;).ToString]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGrSURBVFhHY2AYBaNgFAw0+LCaR+DDah6RAcI8DHuXxB8sn933hJ64bnbPk0vL7c+/Wy2kwzBvfvM1ub5z/+mFlfvP/O+ZW//4+SpNa3AU0NMBKv1n/nfNbXj1dJU2xHJ6OkCl/zTI8mf3VxrZISVBhAPke8/8T5k4639mfx+FuP+/ffu6/3I9p5AsBwf7k+erNG1QLEd2gELX8f/3l2r8/7CahyK8faLJf4Piaf/luk7ALe+a2/DyyUpdRLAjA4QDjv2/R4ED3q/m/b99otF/7cyu/3KtB/7L9Z39rwoPdkNbdHvhgBoOAFm+ud/4vy7ccojPu3EFOzKghgO2TTD8r5vW8l+uZR/Y57Bgf7RSD7/lIECJA0A+B1mundryX655LzzYu+c2PH2w0gB3sCMDeC7oPvk/oansf2pV7P/USuJwUmXif52sbrjlkGBvIBzsyABRDpz9L9d57L9c28H/cq1EYpBakB6kYH+4Up94y0GAGgURNNifkGw5CFDqAGiwPyUp2JEBJQ6ABTvRCQ4bOLY0bsO8+fXXycFrF+afISqrjYJRMApGAR4AACA7BVD5N/IGAAAAAElFTkSuQmCC" Reference="TepcmkiAk0qWEVwoSZb8tw/mSOWGb4QRk-PZiY5icMlfA" Selector="&lt;wnd app='saplogon.exe' title='SAP Logon 800' /&gt;" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="None" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="e84accdeb402bc123e60dc51c4f79e33.jpg" xmlns="">00sJ_WQLLaUOeRmAItVLw7A</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">HardwareEvents</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

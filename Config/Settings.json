@@ -1,0 +1,51 @@
+[
+{
+    "Name": "TestTimeout",
+    "Value": "00:10:00",
+    "Description": "Maximum duration of one test case including SetUp."
+  },
+  {
+    "Name": "TearDownTimeout",
+    "Value": "00:02:00",
+    "Description": "Maximum duration for TearDown cleanup."
+  },
+  {
+    "Name": "SAP_LogonPath",
+    "Value": "C:\\Program Files\\SAP\\FrontEnd\\SAPGUI\\saplogon.exe",
+    "Description": "Local path to SAP Logon executable."
+  },
+  {
+    "Name": "SAP_ConnectionName",
+    "Value": "DEM[172.22.1.42]",
+    "Description": "Exact connection description shown in SAP Logon."
+  },
+  {
+    "Name": "SAP_Client",
+    "Value": "100",
+    "Description": "SAP login client number."
+  },
+{
+  "Name": "SAP_Language",
+  "Value": "EN",
+  "Description": "SAP logon language."
+}, {
+"Name": "CreateSalesOrderTcode",
+"Value": "VA01",
+"Description": "Tcode for creating the sales order"
+},
+ {
+"Name": "OrderType",
+"Value": "ZOR",
+"Description": "Order type"
+},
+ {
+  "Name": "ExceptionEmailTo",
+  "Value": "qa-team@yourcompany.com",
+  "Description": "Comma-separated recipients for test failure alerts."
+},
+{
+  "Name": "SendExceptionEmail",
+  "Value": "True",
+  "Description": "Toggle (True/False) to enable or disable failure email alerts."
+}
+]

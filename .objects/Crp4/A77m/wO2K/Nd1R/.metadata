@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Enter",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Nd1RHgwUl0OWembwY6Eljg",
+  "Reference": "TepcmkiAk0qWEVwoSZb8tw/Nd1RHgwUl0OWembwY6Eljg",
+  "ParentRef": "TepcmkiAk0qWEVwoSZb8tw/wO2KB7bIGEuWiHzfeXpKMw",
+  "Created": "2026-11-25T08:17:14.9501716Z",
+  "Updated": "2026-11-25T08:17:14.9501716Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,147 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="VA01" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="VA01_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>DNOW.Core</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="VA01" sap:VirtualizedContainerService.HintSize="1035.6000000000001,1457.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="SAP Easy Access" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,1434.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="7f87f8d9-11bf-4dc5-a602-a758bf8eaf2b" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,1188" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NSAPCallTransaction DisplayName="Call Transaction" sap:VirtualizedContainerService.HintSize="416,174.4" sap2010:WorkflowViewState.IdRef="NSAPCallTransaction_1" Prefix="/n" ScopeIdentifier="7f87f8d9-11bf-4dc5-a602-a758bf8eaf2b" Transaction="[Config(&quot;CreateSalesOrderTcode&quot;).ToString]" Version="V5" />
+            <ui:LogMessage DisplayName="Log Message - VA01 T-Code Opened" sap:VirtualizedContainerService.HintSize="416,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;BOT has successfully opned VA01 T-Code&quot;]" />
+            <ui:LogMessage DisplayName="Log Message - Order Type" sap:VirtualizedContainerService.HintSize="416,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;BOT is typing Order type as: ZOR &quot;]" />
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Order Type'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="7f87f8d9-11bf-4dc5-a602-a758bf8eaf2b" Text="[Config(&quot;OrderType&quot;).ToString]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="Pik0Q5Cg30SKxOXU1opRWw" DesignTimeRectangle="249, 247, 49, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap tooltip='Sales Document Type' type='GuiCTextField' /&gt;" Guid="38ec2041-d096-4dfa-9369-15ff4cdd7ed7" InformativeScreenshot="e4816fe65752fa7979f9d1bffa779e38.jpg" Reference="TepcmkiAk0qWEVwoSZb8tw/g4uekJsNTk6LH__VjAjO8w" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <ui:LogMessage DisplayName="Log Message - Enter Button" sap:VirtualizedContainerService.HintSize="416,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;BOT is clicking on Enter Button &quot;]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Enter'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,184.8" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7f87f8d9-11bf-4dc5-a602-a758bf8eaf2b" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="2o0f9ku_kk-OQuaeDfUB8w" DesignTimeRectangle="33, 60, 27, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap tooltip='Continue   (Enter)' type='GuiButton' /&gt;" Guid="64887c69-0773-420b-a970-202e7e25387c" InformativeScreenshot="d2af8e19e6a5bab5253429c26faa727d.jpg" Reference="TepcmkiAk0qWEVwoSZb8tw/Nd1RHgwUl0OWembwY6Eljg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Create Sales Documents' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" ContentHash="uFqyxCrS40SVuf9oBwI9aQ" FilePath="[Config(&quot;SAP_LogonPath&quot;).ToString]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMqSURBVFhH7ZVbSJNhGMc9pKmjIkhJ8NVC19xFZbSLHGaKOPWqsCSwtCy8iNSKvEiT5rSL1Knbl+KJ8tumbh5ybaLO49RM3eak7KAIEitsIOZVYRp7iO+z1A0nHibu4vvB/3Lffjzv+39eBwcKCgoKCvtGJ/Dw0ha7e9thjmqL3V0cJqXsgQbRnQlxdapdpBa/O9EnufzZKEN1X0UeXg7tkiRDkGAIUKF+z3OsUAccTLkgw5MGvsjOsMkjtifBCGHrkgxPUuMZ9PDMeO99diUYibVBE57YL8lihPp5ubiulGSvBX0LR+G8oMekEseO9RYx2IcPODutyJkJ8vXAFOghokwHMaUjEFM6bLNElwxDiOAt+OcPAirQmclFClv+tIiu6t5XnQwwE/vPquAoXBKNw5hhHozzv2yasakZuP+iB45z21cEiUJEYcpFafWtnuZceqjF3FZZKxgnHgfD3E+wFSaTCYyz85BRqQBmuhhQrhoQX7c8OaxlUYrf7pmWsiJYDNpyIdZjNwVnjHPwEJNBwIOXgHK6ARVoyemFCrvglShBU/eEfoFz9qDrIZqzpdYquyFoMgF8M85BalEd+KdVAHraR04OkZNrBZU4VmuQBgVhKX4bmP3D1oLEsX6f/QFZlXI4kVIGKKeL/DZx58KEqqVm/JpGX85gWXpYxZaCy3LzkFnRDIy0SkC8TnJyfmQhFL8b8RvqxuzA4P0ujpYa1lkrGFWlB4VuGoY+TsPQh62n/90UPK5UAuNeBSCuClCBhrxzkULlUm11ci/xQvgcWbOEN8PaPUjnjwA7TwUhOQ0QwqvfctjceghIrwHE6wKUrwVf/iiECTtAjse/kXFPhCNPV+tttYbZS8IfBZQ3Aj7PhrYd4vfkriPlOqFNHPdpuIR5mubmZG3TbcxuPHXEnuNgyiW5KH5g+DnzVFM23fJvN4+tBYlCcDDFQi2e3Cvj0sNobo5baMQ62FKQmByxShrxRHX1I/r27pwl3ZIEQzTWDeeKB3aci9hrkOPXNQ28wGAfzy221RqT0rCabnHCYIf45o4zKLki15cHstxcdnisFBQUFBQUNuMv6XLR6jqspWkAAAAASUVORK5CYII=" InformativeScreenshot="26c0c71e2760a6635b991a93dcde47b0.jpg" Reference="TepcmkiAk0qWEVwoSZb8tw/wO2KB7bIGEuWiHzfeXpKMw" Selector="&lt;wnd app='saplogon.exe' title='SAP Easy Access*' /&gt;" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="True" WebAutomationFramework="None" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="uFqyxCrS40SVuf9oBwI9aQ" Reference="TepcmkiAk0qWEVwoSZb8tw/wO2KB7bIGEuWiHzfeXpKMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" ContentHash="wqapDSt4kE2SAGLcTyj6Sw" FilePath="[Config(&quot;SAP_LogonPath&quot;).ToString]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMqSURBVFhH7ZVbSJNhGMc9pKmjIkhJ8NVC19xFZbSLHGaKOPWqsCSwtCy8iNSKvEiT5rSL1Knbl+KJ8tumbh5ybaLO49RM3eak7KAIEitsIOZVYRp7iO+z1A0nHibu4vvB/3Lffjzv+39eBwcKCgoKCvtGJ/Dw0ha7e9thjmqL3V0cJqXsgQbRnQlxdapdpBa/O9EnufzZKEN1X0UeXg7tkiRDkGAIUKF+z3OsUAccTLkgw5MGvsjOsMkjtifBCGHrkgxPUuMZ9PDMeO99diUYibVBE57YL8lihPp5ubiulGSvBX0LR+G8oMekEseO9RYx2IcPODutyJkJ8vXAFOghokwHMaUjEFM6bLNElwxDiOAt+OcPAirQmclFClv+tIiu6t5XnQwwE/vPquAoXBKNw5hhHozzv2yasakZuP+iB45z21cEiUJEYcpFafWtnuZceqjF3FZZKxgnHgfD3E+wFSaTCYyz85BRqQBmuhhQrhoQX7c8OaxlUYrf7pmWsiJYDNpyIdZjNwVnjHPwEJNBwIOXgHK6ARVoyemFCrvglShBU/eEfoFz9qDrIZqzpdYquyFoMgF8M85BalEd+KdVAHraR04OkZNrBZU4VmuQBgVhKX4bmP3D1oLEsX6f/QFZlXI4kVIGKKeL/DZx58KEqqVm/JpGX85gWXpYxZaCy3LzkFnRDIy0SkC8TnJyfmQhFL8b8RvqxuzA4P0ujpYa1lkrGFWlB4VuGoY+TsPQh62n/90UPK5UAuNeBSCuClCBhrxzkULlUm11ci/xQvgcWbOEN8PaPUjnjwA7TwUhOQ0QwqvfctjceghIrwHE6wKUrwVf/iiECTtAjse/kXFPhCNPV+tttYbZS8IfBZQ3Aj7PhrYd4vfkriPlOqFNHPdpuIR5mubmZG3TbcxuPHXEnuNgyiW5KH5g+DnzVFM23fJvN4+tBYlCcDDFQi2e3Cvj0sNobo5baMQ62FKQmByxShrxRHX1I/r27pwl3ZIEQzTWDeeKB3aci9hrkOPXNQ28wGAfzy221RqT0rCabnHCYIf45o4zKLki15cHstxcdnisFBQUFBQUNuMv6XLR6jqspWkAAAAASUVORK5CYII=" Reference="TepcmkiAk0qWEVwoSZb8tw/wO2KB7bIGEuWiHzfeXpKMw" Selector="&lt;wnd app='saplogon.exe' title='SAP Easy Access*' /&gt;" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="True" WebAutomationFramework="None" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="26c0c71e2760a6635b991a93dcde47b0.jpg" xmlns="">0bC8VGLUNmkusTdsrFeRYXA</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">HardwareEvents</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Sales Docume…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "g4uekJsNTk6LH__VjAjO8w",
+  "Reference": "TepcmkiAk0qWEVwoSZb8tw/g4uekJsNTk6LH__VjAjO8w",
+  "ParentRef": "TepcmkiAk0qWEVwoSZb8tw/wO2KB7bIGEuWiHzfeXpKMw",
+  "Created": "2026-11-25T07:30:47.4983873Z",
+  "Updated": "2026-11-25T07:30:47.4983873Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

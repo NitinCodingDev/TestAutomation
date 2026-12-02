@@ -1,0 +1,12 @@
+﻿{
+  "Name": "SAP Logon 800",
+  "Type": "App",
+  "Id": "Crp4KHbjNkKaxRl_zZV_jw",
+  "Reference": "TepcmkiAk0qWEVwoSZb8tw/Crp4KHbjNkKaxRl_zZV_jw",
+  "Created": "2026-11-24T18:35:14.2186506Z",
+  "Updated": "2026-11-24T18:35:14.2186506Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "Name": "SAP_Credential",
+    "AssetName": "DNOW_SAP_TestUser",
+    "Folder": "Test Automation/Agentic Testing Practice/Agent_SOCreation",
+    "Type": "Credential",
+    "Description": "SAP GUI test user credentials."
+  }
+]
